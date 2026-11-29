@@ -9,7 +9,10 @@
 [![team](https://img.shields.io/badge/team-Code%20data%20creation-lightgrey)](https://www.mjhcsp.xyz)
 
 ---
-
+## 注意
+因为模型大小限制，源码有些未公开。
+## 下载完整模型
+https://pan.xunlei.com/s/VP7_x0VgnDNC7rgq5PSp38D4A1?pwd=46d2
 ## 这是什么
 
 一个**能在普通笔记本上完整复现**的微调工程，不是一个「跑分模型」。
