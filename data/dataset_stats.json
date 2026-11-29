@@ -1,0 +1,14 @@
+{
+  "total": 95,
+  "train": 87,
+  "eval": 8,
+  "skipped": 0,
+  "by_category": {
+    "problem": 26,
+    "code": 26,
+    "project": 18,
+    "datagen": 25
+  },
+  "approx_tokens": 83963,
+  "avg_chars_per_sample": 1767
+}

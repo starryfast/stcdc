@@ -1,0 +1,9 @@
+{
+  "prompt": "字符串题的数据怎么造才有区分度？",
+  "answer": "字符串题的区分度来自**长度、重复模式、子串约束**，纯随机串几乎过不了。",
+  "new_tokens": 24,
+  "gen_sec": 438.6,
+  "sec_per_token": 18.27,
+  "adapter": "output/cdc-lora-v3/final",
+  "free_mb_after": 3290
+}
