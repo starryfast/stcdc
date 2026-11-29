@@ -1,72 +1,0 @@
-[09:55:59] threads = 18
-[09:55:59] loading tokenizer from models/Qwen3.5-2B
-[09:56:01] 4bit 量化加载（nf4 + double quant），CPU 反量化
-[09:56:01] model class = AutoModelForImageTextToText
-[transformers] You are loading your model using eetq but no linear modules were found in your model. Please double check your model architecture, or submit an issue on github if you think this is a bug.
-Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights:   0%|          | 1/617 [00:02<26:55,  2.62s/it]Loading weights:   2%|▏         | 11/617 [00:02<01:50,  5.49it/s]Loading weights:   3%|▎         | 17/617 [00:02<01:09,  8.63it/s]Loading weights:   4%|▍         | 25/617 [00:03<00:40, 14.53it/s]Loading weights:   5%|▌         | 31/617 [00:03<00:33, 17.64it/s]Loading weights:   6%|▋         | 40/617 [00:03<00:23, 24.85it/s]Loading weights:   7%|▋         | 46/617 [00:03<00:22, 25.03it/s]Loading weights:   9%|▊         | 53/617 [00:03<00:18, 30.27it/s]Loading weights:  10%|█         | 64/617 [00:03<00:12, 42.88it/s]Loading weights:  12%|█▏        | 71/617 [00:04<00:12, 44.22it/s]Loading weights:  13%|█▎        | 79/617 [00:04<00:11, 45.93it/s]Loading weights:  14%|█▍        | 85/617 [00:04<00:13, 40.79it/s]Loading weights:  15%|█▍        | 92/617 [00:04<00:11, 45.93it/s]Loading weights:  16%|█▌        | 98/617 [00:04<00:15, 32.63it/s]Loading weights:  17%|█▋        | 103/617 [00:05<00:18, 28.20it/s]Loading weights:  18%|█▊        | 114/617 [00:05<00:13, 37.69it/s]Loading weights:  19%|█▉        | 119/617 [00:05<00:14, 33.44it/s]Loading weights:  20%|█▉        | 123/617 [00:05<00:14, 34.15it/s]Loading weights:  21%|██        | 131/617 [00:05<00:11, 41.84it/s]Loading weights:  22%|██▏       | 136/617 [00:05<00:14, 34.01it/s]Loading weights:  23%|██▎       | 143/617 [00:05<00:12, 39.36it/s]Loading weights:  24%|██▍       | 148/617 [00:06<00:15, 30.80it/s]Loading weights:  25%|██▍       | 152/617 [00:06<00:16, 28.09it/s]Loading weights:  26%|██▌       | 159/617 [00:06<00:13, 33.19it/s]Loading weights:  28%|██▊       | 170/617 [00:06<00:09, 46.79it/s]Loading weights:  29%|██▊       | 176/617 [00:06<00:11, 39.63it/s]Loading weights:  29%|██▉       | 181/617 [00:07<00:10, 39.71it/s]Loading weights:  30%|███       | 186/617 [00:07<00:12, 34.10it/s]Loading weights:  31%|███       | 190/617 [00:07<00:12, 33.58it/s]Loading weights:  32%|███▏      | 196/617 [00:07<00:10, 39.07it/s]Loading weights:  33%|███▎      | 201/617 [00:07<00:13, 31.85it/s]Loading weights:  33%|███▎      | 205/617 [00:07<00:13, 31.63it/s]Loading weights:  34%|███▍      | 212/617 [00:07<00:11, 36.22it/s]Loading weights:  36%|███▌      | 221/617 [00:08<00:08, 47.63it/s]Loading weights:  37%|███▋      | 227/617 [00:08<00:10, 38.97it/s]Loading weights:  38%|███▊      | 235/617 [00:08<00:08, 45.95it/s]Loading weights:  39%|███▉      | 241/617 [00:08<00:09, 39.04it/s]Loading weights:  41%|████      | 252/617 [00:08<00:07, 47.67it/s]Loading weights:  42%|████▏     | 258/617 [00:09<00:11, 30.31it/s]Loading weights:  43%|████▎     | 265/617 [00:09<00:10, 35.00it/s]Loading weights:  44%|████▍     | 274/617 [00:09<00:07, 44.37it/s]Loading weights:  45%|████▌     | 280/617 [00:09<00:09, 37.00it/s]Loading weights:  47%|████▋     | 290/617 [00:09<00:06, 47.87it/s]Loading weights:  48%|████▊     | 297/617 [00:10<00:07, 40.54it/s]Loading weights:  49%|████▉     | 305/617 [00:10<00:07, 43.13it/s]Loading weights:  50%|█████     | 311/617 [00:10<00:08, 36.37it/s]Loading weights:  52%|█████▏    | 318/617 [00:10<00:07, 40.62it/s]Loading weights:  55%|█████▍    | 338/617 [00:10<00:03, 70.17it/s]Loading weights:  58%|█████▊    | 359/617 [00:10<00:02, 100.12it/s]Loading weights:  61%|██████    | 376/617 [00:10<00:02, 111.05it/s]Loading weights:  65%|██████▍   | 398/617 [00:11<00:01, 136.61it/s]Loading weights:  68%|██████▊   | 420/617 [00:11<00:01, 156.36it/s]Loading weights:  72%|███████▏  | 442/617 [00:11<00:01, 172.65it/s]Loading weights:  75%|███████▍  | 461/617 [00:11<00:00, 170.74it/s]Loading weights:  78%|███████▊  | 484/617 [00:11<00:00, 178.27it/s]Loading weights:  82%|████████▏ | 506/617 [00:11<00:00, 188.41it/s]Loading weights:  86%|████████▌ | 528/617 [00:11<00:00, 193.69it/s]Loading weights:  89%|████████▉ | 550/617 [00:11<00:00, 199.80it/s]Loading weights:  93%|█████████▎| 571/617 [00:11<00:00, 164.37it/s]Loading weights:  96%|█████████▌| 590/617 [00:12<00:00, 163.23it/s]Loading weights:  99%|█████████▉| 610/617 [00:12<00:00, 141.95it/s]Loading weights: 100%|██████████| 617/617 [00:12<00:00, 50.04it/s] 
-[09:56:29] 续训：从 output\cdc-lora-v1\final 加载 adapter（is_trainable=True）
-trainable params: 16,819,200 || all params: 2,230,060,864 || trainable%: 0.7542
-[09:56:32] gradient checkpointing: on
-[09:56:32] train=87 eval=8
-[09:56:32] trainable params = 16.82M
-[09:56:32] steps/epoch = 44  total_steps = 44  warmup = 1
-[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
-[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-[09:58:54] ep1 step 1/44 loss 1.7617 lr 1.50e-04 141.9s/step eta 101.7min rss 8130MB avail 1100MB
-[10:02:01] ep1 step 2/44 loss 1.1764 lr 1.50e-04 164.6s/step eta 115.3min rss 7674MB avail 1454MB
-[10:03:42] ep1 step 3/44 loss 1.4825 lr 1.49e-04 143.5s/step eta 98.1min rss 7934MB avail 803MB
-[10:06:29] ep1 step 4/44 loss 1.4088 lr 1.48e-04 149.3s/step eta 99.5min rss 7663MB avail 700MB
-[10:07:09] ep1 step 5/44 loss 2.3442 lr 1.47e-04 127.5s/step eta 82.9min rss 7678MB avail 1223MB
-[10:07:13] [mem] 内存 92.4% 触发 trim -> RSS 7678MB => 279MB
-[10:08:10] ep1 step 6/44 loss 1.9515 lr 1.45e-04 116.3s/step eta 73.7min rss 7762MB avail 1658MB
-[10:08:48] ep1 step 7/44 loss 2.1869 lr 1.43e-04 105.2s/step eta 64.8min rss 7771MB avail 1514MB
-[10:09:28] ep1 step 8/44 loss 1.3135 lr 1.40e-04 97.1s/step eta 58.2min rss 7773MB avail 1391MB
-[10:09:28] 保存 checkpoint-8
-[10:10:21] ep1 step 9/44 loss 1.7981 lr 1.38e-04 92.2s/step eta 53.8min rss 7702MB avail 1548MB
-[10:11:10] ep1 step 10/44 loss 1.6081 lr 1.34e-04 87.8s/step eta 49.8min rss 7708MB avail 1579MB
-[10:11:12] [mem] 内存 90.1% 触发 trim -> RSS 7708MB => 272MB
-[10:12:13] ep1 step 11/44 loss 0.9712 lr 1.31e-04 85.6s/step eta 47.1min rss 7921MB avail 1390MB
-[10:13:20] ep1 step 12/44 loss 1.6789 lr 1.27e-04 84.0s/step eta 44.8min rss 7929MB avail 1591MB
-[10:24:51] ep1 step 13/44 loss 1.6600 lr 1.23e-04 130.7s/step eta 67.6min rss 7649MB avail 1085MB
-[10:25:44] ep1 step 14/44 loss 1.4465 lr 1.19e-04 125.1s/step eta 62.6min rss 7684MB avail 1389MB
-[10:26:59] ep1 step 15/44 loss 1.2521 lr 1.14e-04 121.8s/step eta 58.9min rss 7666MB avail 2004MB
-[10:28:06] ep1 step 16/44 loss 2.1236 lr 1.09e-04 118.4s/step eta 55.3min rss 7670MB avail 2240MB
-[10:28:07] 保存 checkpoint-16
-[10:29:14] ep1 step 17/44 loss 2.1156 lr 1.04e-04 115.4s/step eta 51.9min rss 7695MB avail 2002MB
-[10:30:15] ep1 step 18/44 loss 2.3437 lr 9.92e-05 112.4s/step eta 48.7min rss 7706MB avail 1995MB
-[10:31:20] ep1 step 19/44 loss 1.1054 lr 9.40e-05 109.9s/step eta 45.8min rss 7702MB avail 1794MB
-[10:32:24] ep1 step 20/44 loss 1.0178 lr 8.86e-05 107.6s/step eta 43.1min rss 7690MB avail 1525MB
-[10:32:30] [mem] 内存 90.5% 触发 trim -> RSS 7690MB => 291MB
-[10:33:52] ep1 step 21/44 loss 1.6901 lr 8.32e-05 106.7s/step eta 40.9min rss 7936MB avail 1638MB
-[10:34:36] ep1 step 22/44 loss 1.3110 lr 7.77e-05 103.8s/step eta 38.1min rss 7936MB avail 1687MB
-[10:35:19] ep1 step 23/44 loss 2.4652 lr 7.23e-05 101.2s/step eta 35.4min rss 7941MB avail 1744MB
-[10:36:03] ep1 step 24/44 loss 3.5213 lr 6.68e-05 98.8s/step eta 32.9min rss 7935MB avail 1716MB
-[10:36:03] 保存 checkpoint-24
-[10:36:50] ep1 step 25/44 loss 1.2647 lr 6.14e-05 96.7s/step eta 30.6min rss 7819MB avail 2071MB
-[10:37:31] ep1 step 26/44 loss 2.5558 lr 5.60e-05 94.6s/step eta 28.4min rss 7825MB avail 2150MB
-[10:38:14] ep1 step 27/44 loss 1.0455 lr 5.08e-05 92.7s/step eta 26.3min rss 7834MB avail 2030MB
-[10:38:57] ep1 step 28/44 loss 0.6908 lr 4.57e-05 90.9s/step eta 24.2min rss 7716MB avail 2496MB
-[10:39:40] ep1 step 29/44 loss 2.8579 lr 4.07e-05 89.3s/step eta 22.3min rss 7705MB avail 2480MB
-[11:00:51] ep1 step 30/44 loss 1.8131 lr 3.59e-05 128.6s/step eta 30.0min rss 7659MB avail 658MB
-[11:00:57] [mem] 内存 95.9% 触发 trim -> RSS 7660MB => 273MB
-[11:02:13] ep1 step 31/44 loss 2.0451 lr 3.14e-05 127.1s/step eta 27.5min rss 7707MB avail 666MB
-[11:03:11] ep1 step 32/44 loss 1.9950 lr 2.70e-05 125.0s/step eta 25.0min rss 7664MB avail 941MB
-[11:03:12] 保存 checkpoint-32
-[11:04:06] ep1 step 33/44 loss 2.6992 lr 2.29e-05 122.9s/step eta 22.5min rss 7650MB avail 1261MB
-[11:04:50] ep1 step 34/44 loss 2.4401 lr 1.91e-05 120.5s/step eta 20.1min rss 7680MB avail 1672MB
-[11:05:32] ep1 step 35/44 loss 0.9821 lr 1.56e-05 118.3s/step eta 17.7min rss 7698MB avail 1660MB
-[11:05:35] [mem] 内存 89.6% 触发 trim -> RSS 7698MB => 272MB
-[11:06:26] ep1 step 36/44 loss 2.7672 lr 1.25e-05 116.5s/step eta 15.5min rss 7914MB avail 2136MB
-[11:07:09] ep1 step 37/44 loss 1.3663 lr 9.60e-06 114.5s/step eta 13.4min rss 7934MB avail 2167MB
-[11:08:43] ep1 step 38/44 loss 1.6928 lr 7.09e-06 114.0s/step eta 11.4min rss 7700MB avail 1580MB
-[11:11:43] ep1 step 39/44 loss 1.3809 lr 4.95e-06 115.7s/step eta 9.6min rss 1166MB avail 2199MB
-[11:18:49] ep1 step 40/44 loss 1.8574 lr 3.18e-06 123.4s/step eta 8.2min rss 527MB avail 1855MB
-[11:18:54] [mem] 内存 88.4% 触发 trim -> RSS 528MB => 272MB
-[11:18:55] 保存 checkpoint-40
-[11:25:08] ep1 step 41/44 loss 2.5542 lr 1.79e-06 129.7s/step eta 6.5min rss 7649MB avail 1695MB
-[11:26:43] ep1 step 42/44 loss 1.9175 lr 7.99e-07 128.8s/step eta 4.3min rss 7671MB avail 1676MB
-[11:28:38] ep1 step 43/44 loss 1.5888 lr 2.00e-07 128.5s/step eta 2.1min rss 7691MB avail 776MB
-[11:30:14] ep2 step 44/44 loss 1.2162 lr 0.00e+00 127.8s/step eta 0.0min rss 7673MB avail 964MB
-[11:30:21] 完成：44 步，用时 93.8 分钟
-[11:30:21] adapter 在 output\cdc-lora-v2\final

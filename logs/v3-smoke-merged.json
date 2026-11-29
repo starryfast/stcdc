@@ -1,9 +1,0 @@
-{
-  "prompt": "字符串题的数据怎么造才有区分度？",
-  "answer": "字符串题的区分度来自**长度、重复模式、子串约束**，纯随机串几乎过不了。\n\n**必造的五类串**\n\n| 类型 | 构造 | 卡什么 |\n| --- |",
-  "new_tokens": 48,
-  "gen_sec": 1017.8,
-  "sec_per_token": 21.2,
-  "adapter": "(none, merged model)",
-  "free_mb_after": 3595
-}

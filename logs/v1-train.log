@@ -1,59 +1,0 @@
-[22:06:35] threads = 18
-[22:06:35] loading tokenizer from models/Qwen3.5-2B
-[22:06:36] 4bit 量化加载（nf4 + double quant），CPU 反量化
-[22:06:36] model class = AutoModelForImageTextToText
-[transformers] You are loading your model using eetq but no linear modules were found in your model. Please double check your model architecture, or submit an issue on github if you think this is a bug.
-Loading weights:   0%|          | 0/617 [00:00<?, ?it/s]Loading weights:   0%|          | 1/617 [00:01<12:55,  1.26s/it]Loading weights:   2%|▏         | 13/617 [00:01<00:46, 12.90it/s]Loading weights:   4%|▍         | 27/617 [00:01<00:20, 28.46it/s]Loading weights:   7%|▋         | 41/617 [00:01<00:12, 44.95it/s]Loading weights:   8%|▊         | 52/617 [00:01<00:10, 54.63it/s]Loading weights:  11%|█         | 65/617 [00:01<00:08, 64.23it/s]Loading weights:  12%|█▏        | 75/617 [00:01<00:07, 69.36it/s]Loading weights:  14%|█▍        | 89/617 [00:02<00:06, 81.24it/s]Loading weights:  16%|█▌        | 100/617 [00:02<00:07, 66.71it/s]Loading weights:  19%|█▉        | 118/617 [00:02<00:05, 86.37it/s]Loading weights:  22%|██▏       | 133/617 [00:02<00:05, 96.71it/s]Loading weights:  24%|██▎       | 146/617 [00:02<00:04, 103.76it/s]Loading weights:  26%|██▌       | 158/617 [00:02<00:04, 98.43it/s] Loading weights:  28%|██▊       | 172/617 [00:02<00:04, 102.91it/s]Loading weights:  30%|██▉       | 185/617 [00:03<00:04, 107.88it/s]Loading weights:  32%|███▏      | 197/617 [00:03<00:03, 109.49it/s]Loading weights:  34%|███▍      | 209/617 [00:03<00:04, 83.85it/s] Loading weights:  36%|███▋      | 224/617 [00:03<00:04, 94.24it/s]Loading weights:  38%|███▊      | 235/617 [00:03<00:03, 97.45it/s]Loading weights:  40%|███▉      | 246/617 [00:03<00:03, 99.33it/s]Loading weights:  42%|████▏     | 257/617 [00:03<00:04, 86.62it/s]Loading weights:  44%|████▍     | 271/617 [00:03<00:03, 99.38it/s]Loading weights:  46%|████▌     | 282/617 [00:04<00:03, 86.72it/s]Loading weights:  47%|████▋     | 292/617 [00:04<00:04, 80.37it/s]Loading weights:  49%|████▉     | 305/617 [00:04<00:03, 90.23it/s]Loading weights:  51%|█████     | 315/617 [00:04<00:03, 85.25it/s]Loading weights:  56%|█████▋    | 348/617 [00:04<00:01, 140.93it/s]Loading weights:  61%|██████    | 374/617 [00:04<00:01, 169.01it/s]Loading weights:  67%|██████▋   | 412/617 [00:04<00:00, 222.45it/s]Loading weights:  74%|███████▍  | 458/617 [00:04<00:00, 285.92it/s]Loading weights:  82%|████████▏ | 504/617 [00:05<00:00, 331.71it/s]Loading weights:  88%|████████▊ | 542/617 [00:05<00:00, 343.61it/s]Loading weights:  94%|█████████▍| 580/617 [00:05<00:00, 349.96it/s]Loading weights: 100%|█████████▉| 616/617 [00:05<00:00, 268.92it/s]Loading weights: 100%|██████████| 617/617 [00:05<00:00, 113.08it/s]
-[22:06:46] LoRA target_modules (12): ['down_proj', 'gate_proj', 'in_proj_a', 'in_proj_b', 'in_proj_qkv', 'in_proj_z', 'k_proj', 'o_proj', 'out_proj', 'q_proj', 'up_proj', 'v_proj']
-trainable params: 16,819,200 || all params: 2,230,060,864 || trainable%: 0.7542
-[22:06:46] gradient checkpointing: on
-[22:06:46] train=60 eval=8
-[22:06:46] trainable params = 16.82M
-[22:06:46] steps/epoch = 30  total_steps = 30  warmup = 1
-[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
-[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-[22:08:22] ep1 step 1/30 loss 1.8365 lr 2.00e-04 95.1s/step eta 45.9min rss 7795MB avail 1072MB
-[22:09:55] ep1 step 2/30 loss 1.7638 lr 1.99e-04 94.2s/step eta 44.0min rss 7785MB avail 1382MB
-[22:11:18] ep1 step 3/30 loss 1.4586 lr 1.98e-04 90.4s/step eta 40.7min rss 7764MB avail 1570MB
-[22:12:56] ep1 step 4/30 loss 1.6120 lr 1.95e-04 92.3s/step eta 40.0min rss 7772MB avail 1492MB
-[22:14:28] ep1 step 5/30 loss 1.4620 lr 1.91e-04 92.3s/step eta 38.5min rss 7764MB avail 1728MB
-[22:14:31] [mem] 内存 89.2% 触发 trim -> RSS 7764MB => 272MB
-[22:14:31] 保存 checkpoint-5
-[22:16:05] ep1 step 6/30 loss 2.5201 lr 1.86e-04 93.0s/step eta 37.2min rss 8040MB avail 1273MB
-[22:17:39] ep1 step 7/30 loss 1.7813 lr 1.80e-04 93.2s/step eta 35.7min rss 7778MB avail 1080MB
-[22:19:05] ep1 step 8/30 loss 1.8842 lr 1.73e-04 92.3s/step eta 33.8min rss 7778MB avail 1709MB
-[22:19:44] ep1 step 9/30 loss 2.1500 lr 1.65e-04 86.4s/step eta 30.2min rss 7777MB avail 1380MB
-[22:20:20] ep1 step 10/30 loss 1.6474 lr 1.56e-04 81.4s/step eta 27.1min rss 7778MB avail 1452MB
-[22:20:23] [mem] 内存 90.9% 触发 trim -> RSS 7778MB => 272MB
-[22:20:23] 保存 checkpoint-10
-[22:21:12] ep1 step 11/30 loss 1.2432 lr 1.47e-04 78.7s/step eta 24.9min rss 7786MB avail 2122MB
-[22:21:49] ep1 step 12/30 loss 1.1976 lr 1.37e-04 75.2s/step eta 22.6min rss 7786MB avail 1639MB
-[22:22:30] ep1 step 13/30 loss 2.3477 lr 1.27e-04 72.6s/step eta 20.6min rss 7793MB avail 1582MB
-[22:23:09] ep1 step 14/30 loss 2.3121 lr 1.16e-04 70.2s/step eta 18.7min rss 7786MB avail 1840MB
-[22:23:49] ep1 step 15/30 loss 1.7728 lr 1.05e-04 68.2s/step eta 17.0min rss 7797MB avail 1449MB
-[22:23:52] [mem] 内存 90.9% 触发 trim -> RSS 7797MB => 272MB
-[22:23:52] 保存 checkpoint-15
-[22:24:48] ep1 step 16/30 loss 2.8771 lr 9.46e-05 67.6s/step eta 15.8min rss 7782MB avail 2001MB
-[22:25:32] ep1 step 17/30 loss 1.3408 lr 8.38e-05 66.2s/step eta 14.3min rss 7787MB avail 2305MB
-[22:26:11] ep1 step 18/30 loss 1.5029 lr 7.32e-05 64.7s/step eta 12.9min rss 7793MB avail 2450MB
-[22:26:48] ep1 step 19/30 loss 2.0205 lr 6.30e-05 63.2s/step eta 11.6min rss 7792MB avail 2001MB
-[22:27:55] ep1 step 20/30 loss 1.6262 lr 5.32e-05 63.4s/step eta 10.6min rss 7797MB avail 1833MB
-[22:27:59] [mem] 内存 88.6% 触发 trim -> RSS 7797MB => 285MB
-[22:27:59] 保存 checkpoint-20
-[22:29:34] ep1 step 21/30 loss 1.8288 lr 4.39e-05 65.1s/step eta 9.8min rss 8043MB avail 1159MB
-[22:31:06] ep1 step 22/30 loss 1.7429 lr 3.53e-05 66.4s/step eta 8.8min rss 7785MB avail 1252MB
-[22:32:36] ep1 step 23/30 loss 1.5564 lr 2.74e-05 67.4s/step eta 7.9min rss 7775MB avail 1556MB
-[22:33:36] ep1 step 24/30 loss 2.1341 lr 2.04e-05 67.1s/step eta 6.7min rss 7790MB avail 1611MB
-[22:34:13] ep1 step 25/30 loss 1.5652 lr 1.43e-05 65.8s/step eta 5.5min rss 7790MB avail 1406MB
-[22:34:14] [mem] 内存 91.2% 触发 trim -> RSS 7790MB => 328MB
-[22:34:15] 保存 checkpoint-25
-[22:35:02] ep1 step 26/30 loss 2.0857 lr 9.24e-06 65.2s/step eta 4.3min rss 8028MB avail 1491MB
-[22:36:34] ep1 step 27/30 loss 1.2154 lr 5.23e-06 66.2s/step eta 3.3min rss 8041MB avail 1551MB
-[22:38:06] ep1 step 28/30 loss 1.3361 lr 2.34e-06 67.1s/step eta 2.2min rss 8007MB avail 1255MB
-[22:39:37] ep1 step 29/30 loss 1.4504 lr 5.86e-07 67.9s/step eta 1.1min rss 7783MB avail 1610MB
-[22:41:08] ep1 step 30/30 loss 1.9814 lr 0.00e+00 68.7s/step eta 0.0min rss 7787MB avail 1735MB
-[22:41:11] [mem] 内存 89.2% 触发 trim -> RSS 7787MB => 336MB
-[22:41:11] 保存 checkpoint-30
-[22:41:12] 完成：30 步，用时 34.4 分钟
-[22:41:12] adapter 在 output\cdc-lora-v1\final
