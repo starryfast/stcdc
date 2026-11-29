@@ -1,0 +1,19 @@
+# ModelScope 创空间就是 Linux + 2 核 CPU，没有 GPU。
+# CPU 上跑 2B 模型，llama.cpp 比 PyTorch 快 5~20 倍，所以优先装它。
+#
+# 如果 pip 装 llama-cpp-python 时卡在编译，改用官方 CPU wheel 源：
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+
+gradio>=4.44.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+
+llama-cpp-python>=0.3.2
+
+# 兜底后端（没有 GGUF 时用，CPU 上很慢，但能出结果）
+transformers>=4.45.0
+torch>=2.4.0
+accelerate>=0.34.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0

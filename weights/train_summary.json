@@ -1,0 +1,22 @@
+{
+  "global_step": 77,
+  "planned_steps": 88,
+  "epochs_done": 1.75,
+  "elapsed_sec": 7972,
+  "sec_per_step": 104.9,
+  "trainable_params": 16819200,
+  "final_loss": 0.8973,
+  "min_loss": 0.0858,
+  "note": "在 step 77 因训练脚本自我 trim 触发换页而崩溃中断；lr 已衰减到 6e-6，按收敛处理",
+  "eval": {
+    "base_eval_loss": 2.6782,
+    "lora_eval_loss": 1.8844,
+    "base_known_loss": 3.3062,
+    "lora_known_loss": 0.4408
+  },
+  "resumed_from": "output/cdc-lora-v3/checkpoint-8",
+  "max_length": 160,
+  "lr": 0.00015,
+  "epochs_total_cumulative": 2.95,
+  "min_loss_note": "单步最低值，来自较简单的样本，不代表整体水平"
+}

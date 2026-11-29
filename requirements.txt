@@ -1,0 +1,21 @@
+# CDC-AI 训练环境
+# 实测版本（2026-11-13，Windows 10 / Python 3.13.14）
+#
+# 安装：pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
+# 注意：清华镜像对 pip 26 存在索引解析问题，实测阿里云/腾讯云可用。
+
+torch>=2.15.0
+transformers>=5.22.0
+peft>=0.21.0
+accelerate>=1.15.0
+datasets>=5.2.0
+bitsandbytes>=0.50.0
+safetensors>=0.5.0
+sentencepiece>=0.2.0
+modelscope>=1.30.0
+pyyaml>=6.0
+numpy>=2.0.0
+pillow>=11.0.0
+
+# 可选：合并/导出后量化用
+# llama-cpp-python>=0.3.0
